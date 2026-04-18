@@ -1,0 +1,2 @@
+# KODBUD-INTERNSHIP
+internship assignments
